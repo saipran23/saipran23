@@ -14,6 +14,13 @@ I’m **Sai Praneeth Reddy**, an Integrated M.Tech CSE student at **VIT-AP** in 
 
 <table>
 <tr>
+<td colspan="2">
+<h3><a href="https://saipraneethreddyalchuri.qzz.io/">Personal portfolio ↗</a></h3>
+<p>Explore my projects, the backend problems I enjoy solving and my path toward AI engineering.</p>
+<code>TypeScript</code> <code>Vite</code> <code>GSAP</code> &nbsp; · &nbsp; <a href="https://saipraneethreddyalchuri.qzz.io/">Visit site</a> &nbsp; · &nbsp; <a href="https://github.com/saipran23/saipraneethreddyalchuri">Source code</a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/saipran23/OpenShelf">OpenShelf ↗</a></h3>
 <img src="./profile/shelf.gif" width="100%" alt="Search Open Library, save a book and add notes">
@@ -29,45 +36,9 @@ I’m **Sai Praneeth Reddy**, an Integrated M.Tech CSE student at **VIT-AP** in 
 </tr>
 </table>
 
-<details>
-<summary>Preview the OpenShelf dashboard</summary>
-
-<img src="https://github.com/user-attachments/assets/62295c0f-030e-46a6-9832-54fc5a46804d" alt="OpenShelf dashboard with reading statistics and books" width="100%">
-
-</details>
-
-<details>
-<summary><b>Inside OpenShelf</b> · How many books does a reader have in each reading status?</summary>
-
-Here’s an example query using OpenShelf’s PostgreSQL schema. The application passes the reader’s ID as `$1`.
-
-```sql
-SELECT reading_status, COUNT(*) AS book_count
-FROM books
-WHERE user_id = $1
-GROUP BY reading_status
-ORDER BY book_count DESC;
-```
-
-Filtering by reader before grouping keeps the counts specific to one library.
-
-</details>
-
 ## Tech stack
 
-| Area | Tools and languages |
-| :--- | :--- |
-| **Languages** | <img height="32" src="https://skillicons.dev/icons?i=java,js,ts,py&amp;theme=light" alt=""> <br> Java · JavaScript · TypeScript · Python |
-| **Backend** | <img height="32" src="https://skillicons.dev/icons?i=nodejs,express&amp;theme=light" alt=""> <br> Node.js · Express |
-| **Databases** | <img height="32" src="https://skillicons.dev/icons?i=postgres,mysql&amp;theme=light" alt=""> <br> PostgreSQL · MySQL |
-| **Web** | <img height="32" src="https://skillicons.dev/icons?i=html,css&amp;theme=light" alt=""> <br> HTML · CSS |
-| **Tools** | <img height="32" src="https://skillicons.dev/icons?i=git,github,postman,vscode&amp;theme=light" alt=""> <br> Git · GitHub · Postman · VS Code |
-
-## How a book lookup works
-
-<img src="./profile/api.gif" width="100%" alt="A client requests book 42. Express queries PostgreSQL, then returns the title as JSON.">
-
-[Watch the 12-second walkthrough](./request.mp4) · MP4
+<img src="./profile/skills.svg" width="100%" alt="Java, JavaScript, TypeScript, Python, HTML, CSS, Git, Node.js, Express, PostgreSQL, MySQL, GitHub, Postman and VS Code">
 
 ## GitHub analytics
 
@@ -86,12 +57,6 @@ Filtering by reader before grouping keeps the counts specific to one library.
 ![Profile views](https://komarev.com/ghpvc/?username=saipran23&color=467e98&style=flat-square)
 
 </details>
-
-## Problem solving
-
-<a href="https://leetcode.com/u/praneethalchuri/"><img src="https://leetcard.jacoblin.cool/praneethalchuri?theme=light&amp;ext=heatmap" width="520" alt="LeetCode problems solved by difficulty and activity calendar"></a>
-
-[View my LeetCode profile ↗](https://leetcode.com/u/praneethalchuri/)
 
 ## CS foundations
 
