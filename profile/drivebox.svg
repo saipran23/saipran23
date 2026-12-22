@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" width="600" height="260">
+<title>DriveBox · File storage</title>
+<defs><linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#eaf1ff"/><stop offset="1" stop-color="#c8c6ff"/></linearGradient>
+<linearGradient id="folder" x2=".3" y2="1"><stop stop-color="#a3adff"/><stop offset="1" stop-color="#5962cc"/></linearGradient></defs>
+<rect width="600" height="260" rx="24" fill="url(#bg)"/>
+<circle cx="457" cy="130" r="117" fill="white" opacity=".27"/>
+<circle cx="457" cy="130" r="138" stroke="white" opacity=".5" fill="none"/>
+<ellipse cx="461" cy="218" rx="95" ry="11" fill="#202e61" opacity=".12"/>
+<g font-family="Arial,sans-serif" fill="#202e61">
+<text x="31" y="117" font-size="53" font-weight="bold" letter-spacing="-2">DriveBox</text>
+<text x="33" y="155" font-size="25" fill="#4752a0">File storage</text>
+<path d="M34 201h104m-10-10 10 10-10 10" fill="none" stroke="#4752a0" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+</g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="5s" repeatCount="indefinite"/>
+<path d="M351 83q0-17 17-17h53l23 21h92q13 0 13 14v93q0 14-14 14H365q-14 0-14-14Z" fill="#394995"/>
+<g transform="rotate(-9 445 124)"><rect x="386" y="48" width="113" height="128" rx="11" fill="#b3e6fa"/></g>
+<g transform="rotate(8 463 110)"><rect x="412" y="41" width="108" height="129" rx="10" fill="white"/><path d="M428 64h43m-43 15h74m-74 15h55" stroke="#b1baf1" stroke-width="6" stroke-linecap="round"/></g>
+<path d="M351 199l27-82q3-9 15-9h170q15 0 10 14l-25 76q-4 12-16 12H365q-14 0-14-11Z" fill="url(#folder)"/>
+<path d="M387 110h176" stroke="white" stroke-width="3" opacity=".6"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="2.5s" repeatCount="indefinite"/><path d="M458 175v-39m-16 16 16-16 16 16" stroke="white" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+</g>
+<path d="M333 32q0 19 17 19-17 0-17 19 0-19-17-19 17 0 17-19M555 26q0 12 12 12-12 0-12 12 0-12-12-12 12 0 12-12" fill="white"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite"/></path></svg>

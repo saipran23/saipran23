@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" width="600" height="260">
+<title>OpenShelf · Reading tracker</title>
+<defs><linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#e3fbef"/><stop offset="1" stop-color="#a3e4d2"/></linearGradient>
+<linearGradient id="folder" x2=".3" y2="1"><stop stop-color="#a3adff"/><stop offset="1" stop-color="#5962cc"/></linearGradient></defs>
+<rect width="600" height="260" rx="24" fill="url(#bg)"/>
+<circle cx="457" cy="130" r="117" fill="white" opacity=".27"/>
+<circle cx="457" cy="130" r="138" stroke="white" opacity=".5" fill="none"/>
+<ellipse cx="461" cy="218" rx="95" ry="11" fill="#123f41" opacity=".12"/>
+<g font-family="Arial,sans-serif" fill="#123f41">
+<text x="31" y="117" font-size="53" font-weight="bold" letter-spacing="-2">OpenShelf</text>
+<text x="33" y="155" font-size="25" fill="#1a7367">Reading tracker</text>
+<path d="M34 201h104m-10-10 10 10-10 10" fill="none" stroke="#1a7367" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+</g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="5s" repeatCount="indefinite"/>
+<g transform="translate(0 0)">
+<path d="M349 170l107-39 111 42-107 43-105-35Z" fill="#15796e"/>
+<path d="M460 213v-29l103-41v27Z" fill="#fffae7"/>
+<path d="M463 193l96-38m-96 47 96-38" stroke="#e3d5b8" stroke-width="2"/>
+<path d="M460 216l-106-37q-14-6-11-22t12-15l105 38Z" fill="#15796e"/>
+<path d="M348 144l106-39 113 38-107 42Z" fill="#3eafa1"/>
+<path d="M367 149q-7 12-2 31m10-28q-7 12-2 31m65-9q-6 11-3 31" stroke="#ffdc9a" fill="none" stroke-width="4"/>
+</g><g transform="translate(14 -40)">
+<path d="M349 170l107-39 111 42-107 43-105-35Z" fill="#d68349"/>
+<path d="M460 213v-29l103-41v27Z" fill="#fffae7"/>
+<path d="M463 193l96-38m-96 47 96-38" stroke="#e3d5b8" stroke-width="2"/>
+<path d="M460 216l-106-37q-14-6-11-22t12-15l105 38Z" fill="#d68349"/>
+<path d="M348 144l106-39 113 38-107 42Z" fill="#ffbe75"/>
+<path d="M367 149q-7 12-2 31m10-28q-7 12-2 31m65-9q-6 11-3 31" stroke="#ffdc9a" fill="none" stroke-width="4"/>
+</g><g transform="translate(-4 -80)">
+<path d="M349 170l107-39 111 42-107 43-105-35Z" fill="#204658"/>
+<path d="M460 213v-29l103-41v27Z" fill="#fffae7"/>
+<path d="M463 193l96-38m-96 47 96-38" stroke="#e3d5b8" stroke-width="2"/>
+<path d="M460 216l-106-37q-14-6-11-22t12-15l105 38Z" fill="#204658"/>
+<path d="M348 144l106-39 113 38-107 42Z" fill="#31727d"/>
+<path d="M367 149q-7 12-2 31m10-28q-7 12-2 31m65-9q-6 11-3 31" stroke="#ffdc9a" fill="none" stroke-width="4"/>
+</g><path d="M387 64l64-24 73 24-68 26Z" fill="none" stroke="#91d3bd" stroke-width="2"/>
+<path d="M433 65l17-6 21 6-18 7Z" fill="#ffe19a"/>
+<path d="M499 106l25-10v51l-13-6-12 16Z" fill="#e8674d"/>
+</g>
+<path d="M333 32q0 19 17 19-17 0-17 19 0-19-17-19 17 0 17-19M555 26q0 12 12 12-12 0-12 12 0-12-12-12 12 0 12-12" fill="white"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite"/></path></svg>

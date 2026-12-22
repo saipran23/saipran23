@@ -22,15 +22,13 @@ I’m **Sai Praneeth Reddy**, an Integrated M.Tech CSE student at **VIT-AP** in 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/saipran23/OpenShelf">OpenShelf ↗</a></h3>
-<img src="./profile/shelf.gif" width="100%" alt="Search Open Library, save a book and add notes">
-<p>A personal library for tracking reading progress, ratings and notes. Book searches use the Open Library API.</p>
+<a href="https://github.com/saipran23/OpenShelf"><img src="./profile/openshelf.svg" width="100%" alt="OpenShelf — Reading tracker. View repository"></a>
+<p>Find books through Open Library, track your reading progress and save ratings and notes.</p>
 <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/saipran23/Drivebox">DriveBox ↗</a></h3>
-<img src="./profile/drive.gif" width="100%" alt="Select a file, check available space and route the upload">
-<p>A file workspace that checks free space across accounts before routing an upload. It also supports resumable transfers.</p>
+<a href="https://github.com/saipran23/Drivebox"><img src="./profile/drivebox.svg" width="100%" alt="DriveBox — File storage. View repository"></a>
+<p>Route files to accounts with enough space and resume interrupted uploads.</p>
 <code>TypeScript</code> <code>Express</code> <code>MySQL</code>
 </td>
 </tr>
