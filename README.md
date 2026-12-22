@@ -5,7 +5,7 @@
 [LinkedIn](https://www.linkedin.com/in/alchuri-sai-praneeth-reddy/) · [Portfolio](https://saipraneethreddyalchuri.qzz.io/) · [LeetCode](https://leetcode.com/u/praneethalchuri/) · [Email](mailto:praneethalchuri@gmail.com)
 
 ## About
-![Coding](https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif)
+<img align="right" width="240" alt="Coding" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" />
 
 I'm an Integrated M.Tech CSE student at VIT-AP in India, focused on backend engineering, REST APIs and databases. I value clean architecture and practice DSA, trees, graphs and dynamic programming. I'm exploring ML. I'm an aspiring AI/ML engineer.
 
@@ -23,4 +23,4 @@ I'm an Integrated M.Tech CSE student at VIT-AP in India, focused on backend engi
 ## CS foundations
 Data Structures & Algorithms · Object-Oriented Programming · Database Management Systems · Computer Networks · Operating Systems
 
-![Animated laptop](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/80728820-e06b-4f96-9c9e-9df46f0cc0a5)
+<img width="420" alt="Animated laptop" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/80728820-e06b-4f96-9c9e-9df46f0cc0a5" />
