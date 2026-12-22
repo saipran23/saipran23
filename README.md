@@ -40,6 +40,10 @@ I’m **Sai Praneeth Reddy**, an Integrated M.Tech CSE student at **VIT-AP** in 
 
 <img src="./profile/skills.svg" width="100%" alt="Java, JavaScript, TypeScript, Python, HTML, CSS, Git, Node.js, Express, PostgreSQL, MySQL, GitHub, Postman and VS Code">
 
+## Developer journey
+
+<img src="./profile/journey.svg" width="100%" alt="Web foundations to full-stack development, backend engineering and now machine learning with Python. My goal is AI/ML engineering.">
+
 ## GitHub analytics
 
 [Repositories](https://github.com/saipran23?tab=repositories) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3Asaipran23) · [Achievements](https://github.com/saipran23?tab=achievements)
@@ -58,6 +62,16 @@ I’m **Sai Praneeth Reddy**, an Integrated M.Tech CSE student at **VIT-AP** in 
 
 </details>
 
+## Recent activity
+
+<sub>Latest day of commits in each of my three most recently active public repositories, updated daily.</sub>
+
+<!-- recent:start -->
+
+[View public activity](https://github.com/saipran23)
+
+<!-- recent:end -->
+
 ## CS foundations
 
 | Subject | How I practice it |
@@ -67,6 +81,14 @@ I’m **Sai Praneeth Reddy**, an Integrated M.Tech CSE student at **VIT-AP** in 
 | **Database Management Systems (DBMS)** | Design tables, normalize data and write SQL joins. |
 | **Computer Networks** | Trace HTTP requests and responses over TCP/IP. |
 | **Operating Systems** | Study how processes share memory and threads coordinate access to data. |
+
+### Programming joke of the day
+
+<!-- joke:start -->
+
+I asked the API for a joke. It gave me 204 No Content.
+
+<!-- joke:end -->
 
 <details>
 <summary>Developer quote</summary>

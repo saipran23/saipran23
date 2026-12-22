@@ -28,8 +28,46 @@ def summary(user, days):
         svg.append(f'<circle cx="{x}" cy="144" r="7" fill="{color}"/><text x="{x+15}" y="151" font-size="19">{escape(language)} · {count}</text>')
     Path("summary.svg").write_text("".join(svg)+"</svg>")
 
+def refresh_readme(collection):
+    from pathlib import Path
+    import random, re
+    rows = []
+    for entry in collection["commitContributionsByRepository"]:
+        repo = entry["repository"]
+        name = repo["nameWithOwner"]
+        if repo["isPrivate"] or name.lower() == "saipran23/saipran23":
+            continue
+        if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", name):
+            continue
+        nodes = entry["contributions"]["nodes"]
+        if nodes:
+            day = max(nodes, key=lambda item: item["occurredAt"])
+            rows.append((day["occurredAt"][:10], name, day["commitCount"]))
+    lines = []
+    for date, name, count in sorted(rows, reverse=True)[:3]:
+        lines.append(f"- {date} · [{name.split('/')[-1]}](https://github.com/{name}) · {count} commit{'s' if count != 1 else ''}")
+    jokes = [
+        "Why did the SQL query bring a friend? It wanted to join a table.",
+        "I asked the API for a joke. It gave me 204 No Content.",
+        "My code and I have trust issues. We both keep checking the logs.",
+        "I told my database a secret. It committed it immediately.",
+        "Why did the developer take a break? Too many nested loops.",
+        "I named my branch final. Git now has three different endings.",
+        "My cache remembers everything except what I asked for.",
+        "I wrote a joke about recursion. To get it, read this joke again."
+    ]
+    path = Path("README.md")
+    text = path.read_text()
+    for key, content in [("recent", "\n".join(lines) or "[Public activity](https://github.com/saipran23)"),
+                         ("joke", random.choice([j for j in jokes if j not in text]))]:
+        before, tail = text.split(f"<!-- {key}:start -->", 1)
+        _, after = tail.split(f"<!-- {key}:end -->", 1)
+        text = before + f"<!-- {key}:start -->\n\n{content}\n\n<!-- {key}:end -->" + after
+    path.write_text(text)
+
 def update():
     query = """{ user(login:"saipran23") { repositories(first:100, privacy:PUBLIC, ownerAffiliations:[OWNER]) {totalCount nodes {primaryLanguage {name}}} contributionsCollection { totalCommitContributions totalPullRequestContributions
+        commitContributionsByRepository(maxRepositories: 50) { repository { nameWithOwner isPrivate } contributions(first: 100) { nodes { occurredAt commitCount } } }
         contributionCalendar { totalContributions weeks {
           contributionDays { date contributionLevel }
         } }
@@ -42,6 +80,7 @@ def update():
         calendar = user["contributionsCollection"]["contributionCalendar"]
     levels = ["NONE","FIRST_QUARTILE","SECOND_QUARTILE","THIRD_QUARTILE","FOURTH_QUARTILE"]
     days = [day for week in calendar["weeks"] for day in week["contributionDays"]]
+    refresh_readme(user["contributionsCollection"])
     summary(user, days)
     render([levels.index(day["contributionLevel"]) for day in days],calendar["totalContributions"],days[-1]["date"])
 

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<title>From web foundations to machine learning</title>
+<rect width="1000" height="300" rx="22" fill="#edf7ff"/>
+<path d="M53 46V254" stroke="#9fc4db" stroke-width="4"/>
+<path d="M53 46V254" stroke="#238781" stroke-width="4" stroke-dasharray="208"><animate attributeName="stroke-dashoffset" values="208;0;0" dur="8s" repeatCount="indefinite"/></path>
+<g transform="translate(0 46)" font-family="Arial,sans-serif" font-size="24" fill="#173857">
+<circle cx="53" r="13" fill="#6095bb" stroke="#fff" stroke-width="4"/>
+<text x="90" y="8" font-weight="bold">Web foundations</text><text x="399" y="8" fill="#345676">Built pages with HTML, CSS and JavaScript.</text></g>
+<g transform="translate(0 115)" font-family="Arial,sans-serif" font-size="24" fill="#173857">
+<circle cx="53" r="13" fill="#4c80a6" stroke="#fff" stroke-width="4"/>
+<text x="90" y="8" font-weight="bold">Full-stack development</text><text x="399" y="8" fill="#345676">Connected web interfaces to Node.js and SQL.</text></g>
+<g transform="translate(0 184)" font-family="Arial,sans-serif" font-size="24" fill="#173857">
+<circle cx="53" r="13" fill="#27877d" stroke="#fff" stroke-width="4"/>
+<text x="90" y="8" font-weight="bold">Backend engineering</text><text x="399" y="8" fill="#345676">Focused on REST APIs and database design.</text></g>
+<g transform="translate(0 253)" font-family="Arial,sans-serif" font-size="24" fill="#173857">
+<circle cx="53" r="13" fill="#806cba" stroke="#fff" stroke-width="4"/>
+<text x="90" y="8" font-weight="bold">Machine learning</text><text x="399" y="8" fill="#345676">Exploring ML with Python toward an AI/ML role.</text></g></svg>
