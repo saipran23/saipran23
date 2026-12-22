@@ -50,7 +50,7 @@ def render(data,total,end):
                     for dy in (3,10):
                         d.rectangle((x+10,y+dy,x+12,y+dy+2),"white")
         frames.append(b)
-    frames[-1].save("assets/activity.gif",save_all=True,append_images=frames[:-1],loop=0,duration=[2500]+[120]*(len(frames)-1))
+    frames[-1].save("activity.gif",save_all=True,append_images=frames[:-1],loop=0,duration=[2500]+[120]*(len(frames)-1))
 
 if __name__=="__main__":
     update()
