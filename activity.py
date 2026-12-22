@@ -2,8 +2,34 @@ from PIL import Image, ImageDraw, ImageFont
 import datetime, json, os, urllib.request
 from itertools import groupby
 
+def summary(user, days):
+    from collections import Counter
+    from pathlib import Path
+    from html import escape
+    stats = user["contributionsCollection"]
+    repos = user["repositories"]
+    languages = Counter(r["primaryLanguage"]["name"] for r in repos["nodes"] if r["primaryLanguage"])
+    active = [d["contributionLevel"]!="NONE" for d in days]
+    if not active[-1]:
+        active.pop()
+    streak = 0
+    for day in reversed(active):
+        if not day: break
+        streak += 1
+    items = [(repos["totalCount"],"Public repos"),(stats["totalCommitContributions"],"Commits"),(stats["totalPullRequestContributions"],"Pull requests"),(streak,"Current streak (days)")]
+    svg = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 185" width="1040" height="185" font-family="Arial,sans-serif" fill="#163957"><rect width="1040" height="185" rx="18" fill="#e9f6fa"/>']
+    for i,(value,label) in enumerate(items):
+        x = 130+260*i
+        svg.append(f'<g text-anchor="middle"><text x="{x}" y="54" font-size="37" font-weight="bold">{value}</text><text x="{x}" y="86" font-size="21">{label}</text></g>')
+    svg.append('<path d="M30 109 H1010" stroke="#b9d9e7"/><text x="32" y="151" font-size="20">Primary languages by repo</text>')
+    for i,(language,count) in enumerate(languages.most_common(4)):
+        x = 310+i*181
+        color = ["#327aa1","#188a86","#766ab0","#cb7242"][i]
+        svg.append(f'<circle cx="{x}" cy="144" r="7" fill="{color}"/><text x="{x+15}" y="151" font-size="19">{escape(language)} · {count}</text>')
+    Path("summary.svg").write_text("".join(svg)+"</svg>")
+
 def update():
-    query = """{ user(login:"saipran23") { contributionsCollection {
+    query = """{ user(login:"saipran23") { repositories(first:100, privacy:PUBLIC, ownerAffiliations:[OWNER]) {totalCount nodes {primaryLanguage {name}}} contributionsCollection { totalCommitContributions totalPullRequestContributions
         contributionCalendar { totalContributions weeks {
           contributionDays { date contributionLevel }
         } }
@@ -12,9 +38,11 @@ def update():
         data=json.dumps({"query":query}).encode(),
         headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Content-Type":"application/json"})
     with urllib.request.urlopen(request, timeout=30) as response:
-        calendar = json.load(response)["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+        user = json.load(response)["data"]["user"]
+        calendar = user["contributionsCollection"]["contributionCalendar"]
     levels = ["NONE","FIRST_QUARTILE","SECOND_QUARTILE","THIRD_QUARTILE","FOURTH_QUARTILE"]
     days = [day for week in calendar["weeks"] for day in week["contributionDays"]]
+    summary(user, days)
     render([levels.index(day["contributionLevel"]) for day in days],calendar["totalContributions"],days[-1]["date"])
 
 def render(data,total,end):
