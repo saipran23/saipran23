@@ -86,7 +86,7 @@ I’m **Sai Praneeth Reddy**, an Integrated M.Tech CSE student at **VIT-AP** in 
 
 <!-- joke:start -->
 
-I named my branch final. Git now has three different endings.
+I asked the API for a joke. It gave me 204 No Content.
 
 <!-- joke:end -->
 
