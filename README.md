@@ -86,7 +86,7 @@ I’m **Sai Praneeth Reddy**, an Integrated M.Tech CSE student at **VIT-AP** in 
 
 <!-- joke:start -->
 
-I named my branch final. Git now has three different endings.
+My code and I have trust issues. We both keep checking the logs.
 
 <!-- joke:end -->
 
