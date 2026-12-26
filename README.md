@@ -86,7 +86,7 @@ I’m **Sai Praneeth Reddy**, an Integrated M.Tech CSE student at **VIT-AP** in 
 
 <!-- joke:start -->
 
-My code and I have trust issues. We both keep checking the logs.
+I asked the API for a joke. It gave me 204 No Content.
 
 <!-- joke:end -->
 
