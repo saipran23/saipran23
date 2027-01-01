@@ -86,7 +86,7 @@ I’m **Sai Praneeth Reddy**, an Integrated M.Tech CSE student at **VIT-AP** in 
 
 <!-- joke:start -->
 
-Why did the SQL query bring a friend? It wanted to join a table.
+I asked the API for a joke. It gave me 204 No Content.
 
 <!-- joke:end -->
 
